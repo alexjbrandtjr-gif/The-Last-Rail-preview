@@ -1,3 +1,8 @@
 {
-  "states": {}
+  "states": {
+    "cruising": ["bed", "melody"],
+    "interior": ["bed", "melody"],
+    "tension": ["bed", "melody"],
+    "raid": ["bed", "melody"]
+  }
 }
